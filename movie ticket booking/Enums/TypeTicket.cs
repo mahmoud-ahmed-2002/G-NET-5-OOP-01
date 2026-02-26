@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace movie_ticket_booking.Enums
+{
+    internal enum TypeTicket
+    {
+        Standard ,
+        VIP,
+        IMaX
+    }
+}
