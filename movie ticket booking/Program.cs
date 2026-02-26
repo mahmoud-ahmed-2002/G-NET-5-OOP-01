@@ -46,7 +46,6 @@ namespace movie_ticket_booking
             Ticket ticket2= new Ticket(movieName,typeTicket,seat,price);
             ticket1.TicketInfo();
             ticket2.TicketInfo();
-            //Console.WriteLine(typeTicket.ToString());
 
 
         }
